@@ -2,5 +2,5 @@
 window.SIFTELVA_CONFIG = {
   email: "siftelva@gmail.com",       // receives project inquiries from the form
   whatsappNumber: "923340517187",    // digits only, with country code
-  whatsappDisplay: "+92 334 0517187"
+  whatsappDisplay: "+92 334 0517127"
 };
